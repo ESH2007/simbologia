@@ -113,9 +113,9 @@
   var mapEl = document.getElementById("map");
   if (mapEl && window.L) {
     // Plaza de la Revolución (Maydan-e Enqelab), Tehran
-    var plaza = [35.7008, 51.3940];
+    var plaza = [35.7009, 51.3913];
     // University of Tehran main campus (just north)
-    var university = [35.7039, 51.3934];
+    var university = [35.7039, 51.395];
 
     var map = L.map("map", { scrollWheelZoom: false }).setView(plaza, 16);
 
